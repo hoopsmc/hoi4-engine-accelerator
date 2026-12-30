@@ -5,21 +5,19 @@
 <h1 align="center">HOI4 Engine Accelerator</h1>
 
 <p align="center">
+  A project to speed up long <em>Hearts of Iron IV</em> campaigns and mod tests on Windows, macOS and Linux.
+</p>
+
+<p align="center">
   <a href="https://hoi4factory.app"><img src="https://hoi4factory.app/img/workshop/cards/website.gif" width="100%" alt="HOI4 Factory website · Tools, downloads and tutorials"></a>
 </p>
 
 <p align="center">
-  <a href="https://hoi4factory.app/wiki/tools/accelerator"><b>Accelerator design</b></a> · <a href="https://hoi4factory.app/wiki/tools">All guides</a> · <a href="#hoi4-factory-tools">Compare</a>
+  <a href="https://hoi4factory.app/wiki/tools/accelerator"><b>Accelerator design</b></a> · <a href="https://hoi4factory.app/wiki/tools">All guides</a> · <a href="#hoi4-factory-tools">Tools</a>
 </p>
 
 <p align="center">
-  Aims to make <em>Hearts of Iron IV</em> simulate faster for testing mods and long campaigns, on Windows, macOS and Linux.
-</p>
-
-<p align="center">
-  <a href="https://github.com/hoopsmc/hoi4-engine-accelerator#readme"><img alt="Status" src="https://img.shields.io/badge/Status-in%20testing%2C%20no%20release%20yet-d29922"></a>
   <a href="LICENSE"><img alt="License" src="https://img.shields.io/github/license/hoopsmc/hoi4-engine-accelerator"></a>
-  <a href="https://discord.gg/rAXesGcT2t"><img alt="Discord" src="https://img.shields.io/badge/Discord-Join%20Community-7289da?logo=discord&logoColor=white"></a>
   <a href="https://www.youtube.com/@ChaosRedux"><img alt="YouTube" src="https://img.shields.io/badge/YouTube-Chaos%20Redux-ff0000?logo=youtube&logoColor=white"></a>
   <a href="https://ko-fi.com/hoopsmccann"><img alt="Ko-fi" src="https://img.shields.io/badge/Ko--fi-Support%20the%20Project-ff5e5b?logo=kofi&logoColor=white"></a>
   <a href="https://github.com/hoopsmc/hoi4-engine-accelerator/issues"><img alt="Issues" src="https://img.shields.io/badge/Bugs%20%26%20Ideas-Issues-24292f?logo=github&logoColor=white"></a>
@@ -34,16 +32,16 @@
   <a href="docs/CORRECTNESS-CRITERIA.md">Correctness</a>
 </p>
 
+> [!IMPORTANT]
+> **In testing.** This repository contains the design and test plan. The source code and a downloadable release are not available yet.
+
 <p align="center">
   <img src="docs/images/banner.webp" width="100%" alt="HOI4 Engine Accelerator: a gauge in a gold gear, with eight module groups and their switches in the safe profile">
 </p>
 
-> [!IMPORTANT]
-> **In testing. No release yet.** There is nothing to download, and the project's own code is not in this repository yet.
-
 ## What it is for
 
-Suppose you change a supply rule and want to see where the front settles after a year. Would a faster simulation leave the same armies in the same places?
+After changing a supply rule, you might run a campaign for a year to see where the front settles. To trust a faster simulation, you need to know whether the same armies end up in the same places.
 
 The [test plan](docs/CORRECTNESS-CRITERIA.md) calls for four runs of 365 days each, two without the accelerator and two with it. Comparing monthly saves shows when the runs first differ. The diagrams below describe the design.
 
@@ -91,6 +89,10 @@ The [test plan](docs/CORRECTNESS-CRITERIA.md) calls for four runs of 365 days ea
     </td>
   </tr>
 </table>
+
+<p align="center">
+  <a href="https://discord.gg/rAXesGcT2t"><img src="https://hoi4factory.app/img/workshop/cards/discord.gif" width="100%" alt="Join the HOI4 Factory Discord"></a>
+</p>
 
 ## Game licence
 
