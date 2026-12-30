@@ -5,11 +5,18 @@
 <h1 align="center">HOI4 Engine Accelerator</h1>
 
 <p align="center">
+  <a href="https://hoi4factory.app"><img src="https://hoi4factory.app/img/workshop/cards/website.gif" width="100%" alt="HOI4 Factory website · Tools, downloads and tutorials"></a>
+</p>
+
+<p align="center">
+  <a href="https://hoi4factory.app/wiki/tools/accelerator"><b>Accelerator design</b></a> · <a href="https://hoi4factory.app/wiki/tools">All guides</a> · <a href="#hoi4-factory-tools">Compare</a>
+</p>
+
+<p align="center">
   Aims to make <em>Hearts of Iron IV</em> simulate faster for testing mods and long campaigns, on Windows, macOS and Linux.
 </p>
 
 <p align="center">
-  <a href="https://hoi4factory.app"><img alt="Website" src="https://img.shields.io/badge/Website-hoi4factory.app-1f6feb"></a>
   <a href="https://github.com/hoopsmc/hoi4-engine-accelerator#readme"><img alt="Status" src="https://img.shields.io/badge/Status-in%20testing%2C%20no%20release%20yet-d29922"></a>
   <a href="LICENSE"><img alt="License" src="https://img.shields.io/github/license/hoopsmc/hoi4-engine-accelerator"></a>
   <a href="https://discord.gg/rAXesGcT2t"><img alt="Discord" src="https://img.shields.io/badge/Discord-Join%20Community-7289da?logo=discord&logoColor=white"></a>
@@ -36,6 +43,10 @@
 
 ## What it is for
 
+Suppose you change a supply rule and want to see where the front settles after a year. Would a faster simulation leave the same armies in the same places?
+
+The [test plan](docs/CORRECTNESS-CRITERIA.md) calls for four runs of 365 days each, two without the accelerator and two with it. Comparing monthly saves shows when the runs first differ. The diagrams below describe the design.
+
 <table>
   <tr>
     <td>
@@ -48,7 +59,7 @@
     <td>
       <a href="docs/images/card-systems.webp"><img src="docs/images/card-systems.webp" width="312" align="left" alt="Windows, macOS and Linux above the accelerator, with Live Tools, the kit and Setup below"></a>
       <b>One project, three systems</b><br>
-      Windows, macOS and Linux, used by HOI4 Live Tools, the Agentic HOI4 Modding kit and HOI4 Agentic Setup as a separate, optional component.
+      The plan covers Windows, macOS and Linux. Setup would install the accelerator separately so Live Tools could use it for selected tests.
     </td>
   </tr>
   <tr>
@@ -92,57 +103,23 @@ The accelerator changes the code of the running game in memory. Hearts of Iron I
 - [What the upstream plugin changes in the game](docs/CHANGES.md)
 - [Profiles](docs/PROFILES.md): the safe profile for agents and the fast profile for throwaway runs
 - [Correctness criteria](docs/CORRECTNESS-CRITERIA.md)
-- [Release format](docs/RELEASE-FORMAT.md): what Setup installs and where Live Tools finds it
+- [Release format](docs/RELEASE-FORMAT.md): planned layout for Setup and Live Tools
 - [Contributing](CONTRIBUTING.md) and [security](SECURITY.md)
 
-## Part of the Agentic HOI4 Modding workflow
+## HOI4 Factory tools
 
-Downloads and docs for all HOI4 Factory tools are on [hoi4factory.app](https://hoi4factory.app) ([docs.hoi4factory.app](https://docs.hoi4factory.app)).
-
-<table>
-  <tr>
-    <td>
-      <b><a href="https://github.com/hoopsmc/HOI4-Mod-Setup">HOI4 Agentic Setup</a></b><br>
-      The desktop app that prepares your mod for a coding agent and installs the tools.
-    </td>
-  </tr>
-  <tr>
-    <td>
-      <b><a href="https://github.com/hoopsmc/Agentic-HOI4-Modding">Agentic HOI4 Modding</a></b><br>
-      Skills, specialist agents and an offline wiki for building mods with a coding agent.
-    </td>
-  </tr>
-  <tr>
-    <td>
-      <b><a href="https://github.com/hoopsmc/hoi4-agent-tools">HOI4 Agent Tools</a></b><br>
-      Builds and previews focus trees, events, interfaces and maps, and checks script.
-    </td>
-  </tr>
-  <tr>
-    <td>
-      <b><a href="https://github.com/hoopsmc/HOI4-Live-Tools">HOI4 Live Tools</a></b><br>
-      Lets your agent test the mod in the running game.
-    </td>
-  </tr>
-  <tr>
-    <td>
-      <b><a href="https://github.com/hoopsmc/hoi4-imagegen-mcp">HOI4 Imagegen</a></b><br>
-      Focus icons, event pictures, portraits and flags at the sizes the game expects.
-    </td>
-  </tr>
-  <tr>
-    <td>
-      <b><a href="https://github.com/hoopsmc/hoi4-script-extender">HOI4 Script Extender</a></b><br>
-      New things for mod script: react to battles, close borders and change the ground.
-    </td>
-  </tr>
-  <tr>
-    <td>
-      <b><a href="https://github.com/hoopsmc/hoi4-blender-tools">HOI4 Blender Tools</a></b><br>
-      Open, edit, check and export the game's models and animations in Blender.
-    </td>
-  </tr>
-</table>
+| Tool | What it does | How to get it |
+| --- | --- | --- |
+| [HOI4 Agentic Setup](https://github.com/hoopsmc/HOI4-Mod-Setup) | Creates a mod or updates an existing project. | [Desktop app](https://hoi4factory.app/downloads) or [browser ZIP export](https://hoi4factory.app/setup/) |
+| [Agentic HOI4 Modding](https://github.com/hoopsmc/Agentic-HOI4-Modding) | Gives a coding agent HOI4 skills, specialist agents and an offline wiki. | Desktop or browser Setup |
+| [HOI4 Agent Tools](https://github.com/hoopsmc/hoi4-agent-tools) | Checks scripts and previews focus trees, maps and interfaces. | Desktop Setup |
+| [HOI4 Imagegen](https://github.com/hoopsmc/hoi4-imagegen-mcp) | Makes icons, flags and event art in game formats. | Desktop Setup |
+| [HOI4 Portraits for ComfyUI](https://github.com/hoopsmc/comfyui-hoi4-portraits) | Turns reference photos into painted leader portraits. | Desktop Setup with ComfyUI or RunPod |
+| [HOI4 Blender Tools](https://github.com/hoopsmc/hoi4-blender-tools) | Imports, checks and exports models and animations. | Desktop Setup’s 3D workflow or separate add-on |
+| [HOI4 Live Tools](https://github.com/hoopsmc/HOI4-Live-Tools) | Lets an agent playtest a mod in the running game. | Desktop Setup on Windows and macOS. Separate Linux reader |
+| [HOI4 Script Extender](https://github.com/hoopsmc/hoi4-script-extender) | Lets scripts react to battles and change terrain. | Separate Windows install |
+| [HOI4 Engine Accelerator](https://github.com/hoopsmc/hoi4-engine-accelerator) | Explores faster simulation for playtests. | Experimental, no release yet |
+| [ChaosX Bot](https://github.com/hoopsmc/chaosx-discord-bot) | Answers questions about Chaos Redux and Factory tools in Discord. | Separate Discord bot |
 
 ## License
 
