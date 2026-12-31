@@ -9,29 +9,17 @@
 </p>
 
 <p align="center">
-  <a href="https://hoi4factory.app"><img src="https://hoi4factory.app/img/workshop/cards/website.gif" width="100%" alt="HOI4 Factory website · Tools, downloads and tutorials"></a>
-</p>
-
-<p align="center">
-  <a href="https://hoi4factory.app/wiki/tools/accelerator"><b>Accelerator design</b></a> · <a href="https://hoi4factory.app/wiki/tools">All guides</a> · <a href="#hoi4-factory-tools">Compare tools</a>
+  <a href="https://hoi4factory.app"><img src="https://hoi4factory.app/img/workshop/cards/website.gif" width="100%" alt="HOI4 Factory website"></a>
+  <a href="https://hoi4factory.app/wiki/tools/accelerator"><img src="https://hoi4factory.app/img/workshop/cards/docs.gif" width="100%" alt="Documentation"></a>
+  <a href="https://discord.gg/rAXesGcT2t"><img src="https://hoi4factory.app/img/workshop/cards/discord.gif" width="100%" alt="HOI4 Factory Discord"></a>
+  <a href="https://www.youtube.com/@ChaosRedux"><img src="https://hoi4factory.app/img/workshop/cards/youtube.gif" width="100%" alt="Chaos Redux on YouTube"></a>
 </p>
 
 <p align="center">
   <a href="https://github.com/hoopsmc/hoi4-engine-accelerator#readme"><img alt="Status" src="https://img.shields.io/badge/Status-in%20testing%2C%20no%20release%20yet-d29922"></a>
   <a href="LICENSE"><img alt="License" src="https://img.shields.io/github/license/hoopsmc/hoi4-engine-accelerator"></a>
-  <a href="https://discord.gg/rAXesGcT2t"><img alt="Discord" src="https://img.shields.io/badge/Discord-Join%20Community-7289da?logo=discord&logoColor=white"></a>
-  <a href="https://www.youtube.com/@ChaosRedux"><img alt="YouTube" src="https://img.shields.io/badge/YouTube-Chaos%20Redux-ff0000?logo=youtube&logoColor=white"></a>
   <a href="https://ko-fi.com/hoopsmccann"><img alt="Ko-fi" src="https://img.shields.io/badge/Ko--fi-Support%20the%20Project-ff5e5b?logo=kofi&logoColor=white"></a>
   <a href="https://github.com/hoopsmc/hoi4-engine-accelerator/issues"><img alt="Issues" src="https://img.shields.io/badge/Bugs%20%26%20Ideas-Issues-24292f?logo=github&logoColor=white"></a>
-</p>
-
-<p align="center">
-  <a href="#what-it-is-for">What it is for</a> ·
-  <a href="docs/DIRECTION.md">Direction</a> ·
-  <a href="ARCHITECTURE.md">Architecture</a> ·
-  <a href="docs/CHANGES.md">Changes in the game</a> ·
-  <a href="docs/PROFILES.md">Profiles</a> ·
-  <a href="docs/CORRECTNESS-CRITERIA.md">Correctness</a>
 </p>
 
 > [!IMPORTANT]
@@ -92,10 +80,6 @@ The [test plan](docs/CORRECTNESS-CRITERIA.md) calls for four runs of 365 days ea
   </tr>
 </table>
 
-<p align="center">
-  <a href="https://discord.gg/rAXesGcT2t"><img src="https://hoi4factory.app/img/workshop/cards/discord.gif" width="100%" alt="Join the HOI4 Factory Discord"></a>
-</p>
-
 ## Game licence
 
 The accelerator changes the code of the running game in memory. Hearts of Iron IV is used under the Paradox end user licence agreement. Whether that agreement permits such a plugin has not been assessed by this project. Each user decides whether to use it.
@@ -111,6 +95,8 @@ The accelerator changes the code of the running game in memory. Hearts of Iron I
 - [Contributing](CONTRIBUTING.md) and [security](SECURITY.md)
 
 ## HOI4 Factory tools
+
+The wiki has a guide to [this tool](https://hoi4factory.app/wiki/tools/accelerator) and to [all the others](https://hoi4factory.app/wiki/tools).
 
 | Tool | What it does | How to get it |
 | --- | --- | --- |
