@@ -10,7 +10,6 @@
 
 <p align="center">
   <a href="https://hoi4factory.app"><img src="https://hoi4factory.app/img/workshop/cards/website.gif" width="100%" alt="HOI4 Factory website"></a>
-  <a href="https://hoi4factory.app/wiki/tools/accelerator"><img src="https://hoi4factory.app/img/workshop/cards/docs.gif" width="100%" alt="Documentation"></a>
   <a href="https://discord.gg/rAXesGcT2t"><img src="https://hoi4factory.app/img/workshop/cards/discord.gif" width="100%" alt="HOI4 Factory Discord"></a>
   <a href="https://www.youtube.com/@ChaosRedux"><img src="https://hoi4factory.app/img/workshop/cards/youtube.gif" width="100%" alt="Chaos Redux on YouTube"></a>
 </p>
@@ -23,7 +22,7 @@
 </p>
 
 > [!IMPORTANT]
-> **In testing.** This repository contains the design and test plan. The source code and a downloadable release are not available yet.
+> **In testing.** This repository contains the design and test plan. The source code and a downloadable release are not available yet. The [documentation](https://hoi4factory.app/wiki/tools/accelerator) explains the plan.
 
 <p align="center">
   <img src="docs/images/banner.webp" width="100%" alt="HOI4 Engine Accelerator: a gauge in a gold gear, with eight module groups and their switches in the safe profile">
